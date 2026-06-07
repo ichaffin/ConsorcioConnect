@@ -1,0 +1,3 @@
+/* Reset global — el diseño está en App.css */
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
